@@ -1,0 +1,42 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.env/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Logs and outputs
+*.log
+*.out
+*.err
+
+# Model weights and artifacts (large files)
+*.h5
+*.hdf5
+*.ckpt
+*.pt
+*.pth
+*.joblib
+*.pkl
+
+# Data files (optional - only if you store raw datasets locally)
+data/
+datasets/
+
+# Temporary or generated files
+tmp/
+outputs/
+
